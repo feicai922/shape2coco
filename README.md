@@ -6,7 +6,7 @@
 
 在运行脚本前，请按照以下结构组织你的原始数据，以便脚本能够自动配对：
 
-```
+```bash
 ROOT PATH
 ├── imgs/
 │   ├── area_1/
@@ -34,9 +34,7 @@ ROOT PATH
 
 ### 1. 安装依赖
 
-Bash
-
-```
+```bash
 pip install opencv-python numpy shapely fiona rasterio geopandas scikit-learn tqdm
 ```
 
@@ -44,9 +42,7 @@ pip install opencv-python numpy shapely fiona rasterio geopandas scikit-learn tq
 
 在脚本 `run_tiling_and_split.py` 中修改根目录：
 
-Python
-
-```
+```python
 ROOT = r'D:\Code\DataSet\qdn'
 TILE_SIZE = 512  # 切片尺寸
 STRIDE = 512     # 步长 (与尺寸相同则无重叠)
@@ -54,10 +50,14 @@ STRIDE = 512     # 步长 (与尺寸相同则无重叠)
 
 ### 3. 运行转换
 
-Bash
-
-```
+```bash
 python shape2coco.py
+```
+
+### 4. 可视化
+
+```bash
+python vis.py
 ```
 
 ## 📊 输出结果
